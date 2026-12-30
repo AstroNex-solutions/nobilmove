@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "102202503076",
+    "project_id": "codie-752dd",
+    "storage_bucket": "codie-752dd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102202503076:android:773302ec5541349ffd1b31",
+        "android_client_info": {
+          "package_name": "com.nobilmove.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8HOej2-iGszER4X7hP35q_lzrKEUdQC4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
